@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>TENEBRA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="rings">
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+      </div>
+      <div class="preloader-text">TENEBRA</div>
+      <div class="preloader-progress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div class="preloader-percent" id="percent">0%</div>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery" id="gallery">
+    <!-- Transition overlay -->
+    <div class="transition" id="transition">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+
+    <!-- Slides -->
+    <div class="slides" id="slides">
+      <div class="slide active" data-index="0">
+        <div class="slide-bg" style="background-image: url('images/01.jpeg')"></div>
+        <div class="slide-content">
+          <h2>СКВОЗЬ ТЕМНЫЕ ТУЧИ</h2>
+          <p>И дым пепелищ</p>
+        </div>
+      </div>
+      <div class="slide" data-index="1">
+        <div class="slide-bg" style="background-image: url('images/02.jpeg')"></div>
+        <div class="slide-content">
+          <h2>И ВДРУГ</h2>
+          <p>Ослепительный свет</p>
+        </div>
+      </div>
+      <div class="slide" data-index="2">
+        <div class="slide-bg" style="background-image: url('images/03.jpeg')"></div>
+        <div class="slide-content">
+          <h2>ОШИБКА</h2>
+          <p>Ловушка. Западня.</p>
+        </div>
+      </div>
+      <div class="slide" data-index="3">
+        <div class="slide-bg" style="background-image: url('images/04.jpeg')"></div>
+        <div class="slide-content">
+          <h2>СВЕЧА НЕ СПАСЕТ</h2>
+          <p>Молитва отвергнута</p>
+        </div>
+      </div>
+      <div class="slide" data-index="4">
+        <div class="slide-bg" style="background-image: url('images/05.jpeg')"></div>
+        <div class="slide-content">
+          <h2>НЕ ЗНАЮ</h2>
+          <p>Я ли дышу</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation dots -->
+    <div class="nav" id="nav">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+      <button class="dot" data-index="3"></button>
+      <button class="dot" data-index="4"></button>
+    </div>
+
+    <!-- Slide counter -->
+    <div class="counter">
+      <span id="current">01</span>
+      <span class="sep">/</span>
+      <span id="total">05</span>
+    </div>
+  </div>
+
+  <script src="js.js"></script>
+</body>
+</html>
